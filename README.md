@@ -1,2 +1,2 @@
 # TP1
-algorithm Max 
+algorithm
